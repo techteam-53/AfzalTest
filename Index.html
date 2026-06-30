@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M/S. MD SHAREEF - Premium Apparel Manufacturer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Supplementary Styles for newly introduced layout matrices */
+        .ecosystem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .ecosystem-card {
+            background-color: #ffffff;
+            border-left: 4px solid var(--primary-color, #0a2540);
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .ecosystem-card h4 {
+            margin-top: 0;
+            color: var(--primary-color, #0a2540);
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+        .ecosystem-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .ecosystem-list li {
+            padding: 0.4rem 0;
+            border-bottom: 1px dashed #f0f0f0;
+            font-size: 0.95rem;
+        }
+        .facility-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .facility-card {
+            background: #fff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.2s;
+        }
+        .facility-card:hover {
+            transform: translateY(-4px);
+        }
+        .facility-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            background-color: #eaeaea;
+        }
+        .facility-info {
+            padding: 1rem;
+        }
+        .facility-title {
+            font-size: 1.1rem;
+            margin: 0 0 0.5rem 0;
+            color: #111;
+        }
+        .facility-desc {
+            font-size: 0.88rem;
+            color: #555;
+            line-height: 1.4;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">MD <span>SHAREEF</span></div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav id="navigation-bar">
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#compliance">Compliance</a></li>
+                    <li><a href="#portfolio">Our Portfolio</a></li>
+                    <li><a href="#facility">Infrastructure</a></li>
+                    <li><a href="#financials">Performance</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="badge">Govt. Registered Micro Enterprise</div>
+            <h1>M/S. MD SHAREEF</h1>
+            <p>Premium manufacturing custom tailoring house supplying high-grade corporate suits, formal blazers, traditional Nehru jackets, and institutional wear.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">Corporate Profile</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Established in the year 2017 in New Delhi, India, <strong>M/S. MD SHAREEF</strong> has built an outstanding reputation as a premier manufacturer and supplier of top-grade textile garments[cite: 131].</p>
+                <p>Our organization is strategically operating from the national capital region, offering distinct logistical advantages for centralized distribution across Northern India and swift access to premium raw material hubs[cite: 137, 138].</p>
+                <p>Driven by an unwavering commitment to quality control, operational integrity, and absolute customer fulfillment, we serve an expanding network of elite wholesalers and end-consumers[cite: 124, 141]. We manage a verified on-site professional workforce optimized for heavy-volume tailoring output[cite: 102, 136].</p>
+            </div>
+            <div class="profile-card">
+                <h3>Management & Leadership</h3>
+                <p><strong>Proprietor:</strong> Mohammad Sharif [cite: 132]</p>
+                <p><strong>Father's Name:</strong> Jamil Ahmad [cite: 143]</p>
+                <p><strong>Age Profile:</strong> 42 Years [cite: 143]</p>
+                <p><strong>Industry Experience:</strong> ~7 Years of highly specialized apparel expertise [cite: 135]</p>
+                <p><strong>Educational Qualification:</strong> Graduate [cite: 143]</p>
+                <p style="margin-top: 1rem; font-style: italic; color: #666;">"Backed by an expertly trained administrative team and dedicated production staff focused on optimizing production capacities to match evolving scale requirements[cite: 136, 145]."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compliance" style="background-color: var(--bg-light); max-width: 100%; width: 100%;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0;">
+            <h2 class="section-title">Statutory Registrations</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Official Record Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Udyam Registration Number</strong></td>
+                            <td>UDYAM-UP-60-0010279 [cite: 40]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Enterprise Classification</strong></td>
+                            <td>Micro Enterprise (Manufacturing Sector) [cite: 43, 52]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>GSTIN / UIN</strong></td>
+                            <td>07BNNPS1648M1Z9 [cite: 4]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Enterprise Core Activity Codes (NIC)</strong></td>
+                            <td>
+                                <strong>14101</strong> - Manufacture of all types of textile garments and clothing accessories [cite: 70]<br>
+                                <strong>14109</strong> - Manufacture of wearing apparel n.e.c. [cite: 70]
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Primary Banker</strong></td>
+                            <td>YES BANK [cite: 100]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bank IFSC Code</strong></td>
+                            <td>YESB0000640 [cite: 100]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Current Account Number</strong></td>
+                            <td>064063400000427 [cite: 100]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Human Resource Metrics</strong></td>
+                            <td>6 Active Staff Members (5 Male / 1 Female) [cite: 102]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2 class="section-title">Product Portfolio</h2>
+        <p style="text-align: center; color: #666; margin-top: -1rem;">Explore our diverse production capability across multiple tailored garment lines.</p>
+
+        <h3 class="category-title">Premium Three-Piece Suits</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.53 PM (1).jpeg" alt="Executive Grey 3-Piece Suit" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Executive Solid Grey Suit</h4>
+                    <p class="product-desc">Classic tone-on-tone three-piece suiting paired with a coordinating checked inner vest and formal tie detailing.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.53 PM (2).jpeg" alt="Royal Blue Tailored Suit" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Tailored Royal Blue Suit</h4>
+                    <p class="product-desc">Impeccably detailed mid-blue three-piece corporate ensemble structured with peak lapels and premium contrast inner waistcoat lining.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.53 PM.jpeg" alt="Navy Windowpane Grid Suit" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Navy Windowpane Grid Suit</h4>
+                    <p class="product-desc">Sophisticated check-patterned dark navy luxury wool-blend evening suit, completed with satin lapel accents and matching bow tie style options.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.54 PM.jpeg" alt="Classic Midnight Navy Suit" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Classic Midnight Navy Suit</h4>
+                    <p class="product-desc">Traditional solid midnight navy suiting matching uniquely with a powder blue patterned micro-grid contrast inner vest.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-title">Traditional Nehru Jackets (Sadris)</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.52 PM (1).jpeg" alt="Rust Red Nehru Vest" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Rust Terracotta Tweed Sadri</h4>
+                    <p class="product-desc">Premium woolen-blend textured festive waist vest styling with low mandarin collar profiles and structural patch utility pockets.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.52 PM (2).jpeg" alt="Burgundy Textured Nehru Vest" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Deep Burgundy Woven Sadri</h4>
+                    <p class="product-desc">Intricate geometric micro-texture weave fabric base highlighted with high-gloss spherical dome buttons and structured welt chest pockets.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-28 at 1.27.52 PM.jpeg" alt="Navy Blue Woolen Nehru Vest" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Deep Navy Indigo Woolen Sadri</h4>
+                    <p class="product-desc">Sleek, heavily-brushed solid dark indigo formal waistcoat optimal for winter ceremonial settings or corporate traditional look book pairing.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-title">Designer & Fashion Blazers</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.11 AM.jpeg" alt="Premium Striped Design Blazer" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Premium Striped Fashion Blazer</h4>
+                    <p class="product-desc">Modern-fit, vertically striped custom designer smart jackets featuring stylish safari pocket buttons and military shoulder accents.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.12 AM (1).jpeg" alt="Classic Beige Herringbone Blazer" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Herringbone Structured Blazer</h4>
+                    <p class="product-desc">Timeless cream micro-herringbone pattern tweed style coat with distinct high-contrast brown stitched piping detailing on labels and pockets.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.12 AM.jpeg" alt="Classic Check Pattern Blazer" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Smart Casual Plaid Outerwear</h4>
+                    <p class="product-desc">Richly-toned windowpane plaid charcoal checks blazer optimal for corporate as well as semi-formal engagements with suede-piped margins.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-title">Institutional & Tactical Gear</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.17 AM (1).jpeg" alt="Indian Army Dress Uniform" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Institutional Uniform Solutions</h4>
+                    <p class="product-desc">Precision-tailored ceremonial and field dress uniforms built strictly to custom regulatory defense and corporate frameworks.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.17 AM (3).jpeg" alt="Khaki Police Winter Jacket" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Heavy-Duty Tactical Utility Jackets</h4>
+                    <p class="product-desc">Full-sleeve utility winter parkas featuring thermal protection lining, multiple storage box flaps, and functional hoods.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.17 AM.jpeg" alt="Digital Camouflage Jacket" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Digital Camouflage Tactical Outerwear</h4>
+                    <p class="product-desc">All-weather high-durability pixelated tactical print jackets structured for rugged protective security environments.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.18 AM (1).jpeg" alt="Custom Police Service Tunic" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Custom Police Service Tunic</h4>
+                    <p class="product-desc">Dark formal service jacket featuring structured shoulder epaulets, custom insignia mounts, and regulatory brass closures.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.18 AM (2).jpeg" alt="Official Games Representative Blazer" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Official Delegate Representation Blazer</h4>
+                    <p class="product-desc">Custom institutional blazers tailored with precision chest crest embroidery and flag patches for official international sports frameworks.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.18 AM (3).jpeg" alt="State & UT Police Blazer Coat" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">State & UT Police Blazer Coat</h4>
+                    <p class="product-desc">Premium navy institutional blazer detailed with metallic button styling and official dual-headed eagle gold crest pocket embroidery.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.18 AM.jpeg" alt="Air Force Service Dress Blazer" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Air Force Service Dress Blazer</h4>
+                    <p class="product-desc">Strictly structured deep navy officer blazer adorned with horizontal sleeve braids, customized ribbon bars, and official wing mounts.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.19 AM (1).jpeg" alt="Tactical Camouflage Field Bomber" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Tactical Camouflage Field Bomber</h4>
+                    <p class="product-desc">High-durability woodland camo outerwear configured with front zipper locks, elasticized hems, and utility sleeve zipper storage.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.19 AM (2).jpeg" alt="Classic Khaki Police Blazer" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Classic Khaki Police Blazer</h4>
+                    <p class="product-desc">Standard-issue regulatory khaki dress blazer designed with functional buttoned box-pleat chest pockets and crisp matching lapels.</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/WhatsApp Image 2026-06-30 at 9.33.19 AM.jpeg" alt="Naval Officer Tunic Dress Uniform" class="product-img">
+                <div class="product-info">
+                    <h4 class="product-title">Naval Officer Dress Uniform</h4>
+                    <p class="product-desc">Impeccable high-neck white ceremonial service tunic featuring professional shoulder boards, ribbon medals, and custom tailoring specs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ecosystem" style="background-color: var(--bg-light); padding: 3rem 0;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 1rem;">
+            <h2 class="section-title">Operational Ecosystem</h2>
+            <p style="text-align: center; color: #666; margin-top: -1rem;">Strategic trade networks and alliances establishing enterprise value execution[cite: 141].</p>
+            <div class="ecosystem-grid">
+                <div class="ecosystem-card">
+                    <h4>Primary Supply Line Entities</h4>
+                    <ul class="ecosystem-list">
+                        <li>COBB APPARELS PVT LTD [cite: 141]</li>
+                        <li>BITIYA GARMENTS [cite: 141]</li>
+                        <li>NEO CREATIONS [cite: 141]</li>
+                    </ul>
+                </div>
+                <div class="ecosystem-card">
+                    <h4>Contracted Bulk Enterprise Buyers</h4>
+                    <ul class="ecosystem-list">
+                        <li>ARHAM ENTERPRISES [cite: 141]</li>
+                        <li>JMS FABRICS [cite: 141]</li>
+                        <li>PRAGATI ENTERPRISES [cite: 141]</li>
+                        <li>MANDALA DIGITECH [cite: 141]</li>
+                        <li>S D ENTERPRISES [cite: 141]</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="facility" style="padding: 3rem 0;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 1rem;">
+            <h2 class="section-title">Manufacturing Infrastructure</h2>
+            <p style="text-align: center; color: #666; margin-top: -1rem;">On-site physical inspection profiles and industrial workflow deployments inside our central New Delhi unit[cite: 129, 131].</p>
+            
+            <div class="facility-grid">
+                <div class="facility-card">
+                    <img src="images/1.png" alt="MD SHAREEF Corporate Unit Entrance" class="facility-img">
+                    <div class="facility-info">
+                        <h4 class="facility-title">Main Corporate Entryway</h4>
+                        <p class="facility-desc">Strategic operational site located in New Delhi with registered branding signage and management checkpoints managing field deliveries[cite: 129, 157].</p>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <img src="images/2.png" alt="Industrial Tailoring Assembly Floor" class="facility-img">
+                    <div class="facility-info">
+                        <h4 class="facility-title">Heavy Industrial Assembly Line</h4>
+                        <p class="facility-desc">Rows of motorized industrial stitching machines configured for standardized high-capacity outputs of structured formal trousers and coats[cite: 131, 157].</p>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <img src="images/5.png" alt="Finished Garments Logistics Vault" class="facility-img">
+                    <div class="facility-info">
+                        <h4 class="facility-title">Logistics & Finished Goods Sorting</h4>
+                        <p class="facility-desc">Specialized overhead structural organizational storage lines protecting semi-finished textiles and high-density trousers awaiting package delivery[cite: 157].</p>
+                    </div>
+                </div>
+                <div class="facility-card">
+                    <img src="images/6.png" alt="Proprietor Supervision Workspace" class="facility-img">
+                    <div class="facility-info">
+                        <h4 class="facility-title">Executive Quality Supervision Hub</h4>
+                        <p class="facility-desc">Primary processing and final finishing table operations supervised by management to protect item finish tolerances[cite: 145, 157].</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="financials" style="background-color: var(--bg-light);">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 3rem 0;">
+            <h2 class="section-title">Verified Financial Performance</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #666;">Demonstrating consistent, stable fiscal track records over consecutive audited assessment cycles[cite: 156].</p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Financial Year</th>
+                            <th>Gross Annual Turnovers (INR)</th>
+                            <th>Net Declared Profit (INR)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>FY 2023-24</strong></td>
+                            <td>Rs. 1,30,94,299.00 [cite: 157]</td>
+                            <td>Rs. 10,25,658.00 [cite: 157]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>FY 2022-23</strong></td>
+                            <td>Rs. 1,22,63,101.00 [cite: 104]</td>
+                            <td>Rs. 8,90,350.00 [cite: 157]</td>
+                        </tr>
+                        <tr>
+                            <td><strong>FY 2021-22</strong></td>
+                            <td>Rs. 93,99,878.00 [cite: 104]</td>
+                            <td>Rs. 8,15,509.00 [cite: 157]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="max-width: 1000px; margin: 1.5rem auto 0 auto; padding: 0 1rem; font-size: 0.9rem; color: #555; line-height: 1.5;">
+                <p>• <strong>Audited Capital Commitment:</strong> Proprietor Mohammad Sharif has actively deployed a personal equity baseline capital of <strong>Rs. 48,83,775.00</strong> into the firm's liquidity structure[cite: 154].</p>
+                <p>• <strong>Tax Compliance Track Record:</strong> Active tax standing with verified, consecutive statutory Income Tax Return filings (ITR-4 framework) processed through the Ministry of Micro, Small and Medium Enterprises[cite: 104].</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-details">
+                <div>
+                    <h4>Registered & Corporate Office</h4>
+                    <p>1340-A, Gasli No.44, Shahadara Zaffrabad,<br>New Delhi, North East Delhi, Delhi - 110053 [cite: 129]</p>
+                </div>
+                <div>
+                    <h4>Direct Mobile Link</h4>
+                    <p><a href="tel:+919312908387" style="color: inherit; text-decoration: none;">+91 9312908387</a> [cite: 55]</p>
+                </div>
+                <div>
+                    <h4>Corporate Email Address</h4>
+                    <p><a href="mailto:mohdrizwan8392@gmail.com" style="color: var(--primary-color);">mohdrizwan8392@gmail.com</a> [cite: 67]</p>
+                </div>
+                <div>
+                    <h4>Geographical Location Coordinates</h4>
+                    <p>Latitude: 28.619817, Longitude: 79.807639 [cite: 108]</p>
+                </div>
+            </div>
+            <div style="background-color: var(--bg-light); padding: 2rem; border-radius: 4px;">
+                <h3 style="margin-bottom: 1rem; color: var(--primary-color);">Business Inquiries</h3>
+                <p style="font-size: 0.95rem; margin-bottom: 1rem; color: #555;">We accept wholesale manufacturing contracts for premium retailers, brand label distributors, institutional agencies, and uniform defense entities nationwide[cite: 141].</p>
+                <p><strong>DIC Support Jurisdiction:</strong> Pilibhit (Uttar Pradesh) & Agra MSME-DFO [cite: 78, 80]</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 M/S. MD SHAREEF. All Rights Reserved. Computer Generated Portfolio Representation[cite: 75].</p>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navigationBar = document.getElementById('navigation-bar');
+        const navLinks = document.querySelectorAll('#navigation-bar ul li a');
+
+        function toggleMenu() {
+            navigationBar.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('open');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if(navigationBar.classList.contains('active')) {
+                    toggleMenu();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
